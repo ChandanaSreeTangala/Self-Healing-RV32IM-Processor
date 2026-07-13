@@ -1,4 +1,4 @@
-# Self-Healing Quad-Core RV32IM System (Batch-08)
+# Self-Healing Quad-Core RV32IM System 
 
 This repository contains the RTL implementation and source code for a **Self-Healing Quad-Core RISC-V Processor**. This project implements in-situ hardware aging compensation to mitigate silicon degradation effects (NBTI/HCI) in real-time.
 
